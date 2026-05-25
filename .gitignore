@@ -1,0 +1,16 @@
+# Binary
+/flood
+/flood.exe
+
+# Proxy data files
+*.txt
+!go.sum
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
